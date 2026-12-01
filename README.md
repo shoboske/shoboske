@@ -2,7 +2,7 @@
 
 **Software Engineer | AI & Machine Learning | Backend & System Architecture**
 
-I’m a software engineer with 5+ years of professional experience building, architecting, and delivering software solutions. My work spans backend systems, web applications, integrations, and scalable services, with a strong focus on building software that solves real problems.
+I’m a software engineer with 6+ years of professional experience building, architecting, and delivering software solutions. My work spans backend systems, web applications, integrations, and scalable services, with a strong focus on building software that solves real problems.
 
 I have an MSc in Information Technology, specialising in **Artificial Intelligence and Machine Learning**, and I'm increasingly focused on exploring the intersection of traditional software engineering and AI.
 
@@ -72,17 +72,11 @@ My MSc research project exploring recommender systems and machine learning.
 - Experimented with multiple recommendation approaches.
 - Explored hybrid recommendation models and evaluated their performance.
 
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shoboske&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shoboske&layout=compact&theme=radical)
-
 ## 🌐 Let's Connect
 
 I'm always interested in connecting with fellow engineers, discussing interesting technical problems, and collaborating on meaningful projects.
 
-- 🌍 **Portfolio:** [michaelshobo.dev/portfolio](https://michaelshobo.dev/portfolio)
+- 🌍 **Portfolio:** [michaelshobo.dev/portfolio](https://michaelshobo.dev)
 - 💼 **LinkedIn:** [Michael Shobowale](https://www.linkedin.com/in/michael-shobowale)
 - 🐙 **GitHub:** [@shoboske](https://github.com/shoboske)
 - 🐦 **X:** [@shoboske](https://x.com/shoboske)
