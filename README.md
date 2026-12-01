@@ -1,59 +1,93 @@
-# Hi there, I'm Michael Shobowale 👋🏿
+# Hi, I'm Michael Shobowale 👋🏿
 
-_everything below here was AI generated_ :) 
+**Software Engineer | AI & Machine Learning | Backend & System Architecture**
 
-Welcome to my GitHub profile! I'm a passionate developer with a keen interest in web development, backend systems, and software engineering. Here's a bit about me:
+I’m a software engineer with 5+ years of professional experience building, architecting, and delivering software solutions. My work spans backend systems, web applications, integrations, and scalable services, with a strong focus on building software that solves real problems.
 
-## 🚀 About Me
+I have an MSc in Information Technology, specialising in **Artificial Intelligence and Machine Learning**, and I'm increasingly focused on exploring the intersection of traditional software engineering and AI.
 
-- 🌱 I’m currently learning advanced backend development and cloud computing.
-- 👯 I’m looking to collaborate on projects related to web development and backend systems.
-- 💬 Ask me about web development, backend systems, and software engineering.
-- 📫 How to reach me: https://michaelshobowale.com/contact
-- ⚡ Fun fact: I love exploring new technologies and contributing to open-source projects.
+I enjoy taking ideas from concept to production, understanding how systems work under the hood, and finding better ways to build them.
 
-## 🛠️ Languages and Tools
+## 🚀 What I'm Interested In
 
-![Python](https://img.shields.io/badge/-Python-333333?style=flat&logo=python)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript)
-![TypeScript](https://img.shields.io/badge/-TypeScript-333333?style=flat&logo=typescript)
-![React](https://img.shields.io/badge/-React-333333?style=flat&logo=react)
-![Node.js](https://img.shields.io/badge/-Node.js-333333?style=flat&logo=node.js)
-![Firebase](https://img.shields.io/badge/-Firebase-333333?style=flat&logo=firebase)
-![Git](https://img.shields.io/badge/-Git-333333?style=flat&logo=git)
-![VS Code](https://img.shields.io/badge/-VS%20Code-333333?style=flat&logo=visual-studio-code)
+- **AI Engineering:** AI agents, LLM applications, agent frameworks, MCP, and practical AI integrations.
+- **Software Architecture:** Designing maintainable, scalable systems and distributed applications.
+- **Backend Engineering:** APIs, microservices, integrations, and data-driven applications.
+- **Web Development:** Building functional, intuitive, and maintainable applications.
+- **Continuous Learning:** Exploring new technologies and understanding how they can be applied to real-world problems.
 
-## 📈 GitHub Stats
+## 🛠️ Technologies & Tools
 
-![Shoboske's GitHub stats](https://github-readme-stats.vercel.app/api?username=shoboske&show_icons=true&theme=radical)
+**Languages**
 
-## 🌟 Top Open Source Contributions
+![C#](https://img.shields.io/badge/C%23-333333?style=flat&logo=csharp)
+![Python](https://img.shields.io/badge/Python-333333?style=flat&logo=python)
+![TypeScript](https://img.shields.io/badge/TypeScript-333333?style=flat&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-333333?style=flat&logo=javascript)
+![PHP](https://img.shields.io/badge/PHP-333333?style=flat&logo=php)
 
-### [aspnetcore](https://github.com/dotnet/aspnetcore)
+**Frameworks & Platforms**
+
+![.NET](https://img.shields.io/badge/.NET-333333?style=flat&logo=dotnet)
+![Angular](https://img.shields.io/badge/Angular-333333?style=flat&logo=angular)
+![Laravel](https://img.shields.io/badge/Laravel-333333?style=flat&logo=laravel)
+![Vue.js](https://img.shields.io/badge/Vue.js-333333?style=flat&logo=vuedotjs)
+![React](https://img.shields.io/badge/React-333333?style=flat&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-333333?style=flat&logo=nextdotjs)
+
+**AI, Data & Infrastructure**
+
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-333333?style=flat&logo=scikitlearn)
+![Firebase](https://img.shields.io/badge/Firebase-333333?style=flat&logo=firebase)
+![Docker](https://img.shields.io/badge/Docker-333333?style=flat&logo=docker)
+![Git](https://img.shields.io/badge/Git-333333?style=flat&logo=git)
+![SQL](https://img.shields.io/badge/SQL-333333?style=flat&logo=postgresql)
+
+## 🌟 Open Source Contributions
+
+A few projects I've contributed to:
+
+### [ASP.NET Core](https://github.com/dotnet/aspnetcore)
 - Improved the usage of constants in database operations to enhance code maintainability.
 
-### [serilog-enrichers-clientinfo](https://github.com/serilog-contrib/serilog-enrichers-clientinfo)
+### [Serilog Enrichers ClientInfo](https://github.com/serilog-contrib/serilog-enrichers-clientinfo)
 - Simplified conditional logic to improve code readability.
 
 ### [ng-toggle](https://github.com/nth-cloud/ng-toggle)
 - Updated documentation to correctly reflect component usage.
 
-### [ember-ui](https://github.com/fleetbase/ember-ui)
-- Added support for the Nigerian Naira (NGN) to the list of supported currencies.
+### [Ember UI](https://github.com/fleetbase/ember-ui)
+- Added support for the Nigerian Naira (NGN) to supported currencies.
 
 ## 📚 Notable Projects
 
-### [alpha-learning-api](https://github.com/shoboske/alpha-learning-api)
-- Implemented CORS configuration support and updated leaderboard documentation.
-- Integrated Firebase authentication and enhanced middleware support.
-- Added gamification features like XP, streaks, levels, achievements, and leaderboard.
+### [Alpha Learning API](https://github.com/shoboske/alpha-learning-api)
+An API powering an educational platform.
+- Implemented Firebase authentication and enhanced middleware support.
+- Added gamification features, including XP, streaks, levels, achievements, and leaderboards.
+- Improved API configuration and documentation.
 
-### [masters-thesis](https://github.com/shoboske/masters-thesis)
-- Added training data for my master's thesis project.
+### [Master's Thesis](https://github.com/shoboske/masters-thesis)
+My MSc research project exploring recommender systems and machine learning.
+- Experimented with multiple recommendation approaches.
+- Explored hybrid recommendation models and evaluated their performance.
 
-## 🌐 Connect with Me
+## 📈 GitHub Stats
 
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat)](https://www.linkedin.com/in/michael-shobowale)
-![X (formerly Twitter) URL](https://img.shields.io/twitter/url?url=https%3A%2F%2Fx.com%2Fshoboske&logo=X)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shoboske&show_icons=true&theme=radical)
 
-Thanks for visiting my profile! Have a great day! 😊
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shoboske&layout=compact&theme=radical)
+
+## 🌐 Let's Connect
+
+I'm always interested in connecting with fellow engineers, discussing interesting technical problems, and collaborating on meaningful projects.
+
+- 🌍 **Portfolio:** [michaelshobo.dev/portfolio](https://michaelshobo.dev/portfolio)
+- 💼 **LinkedIn:** [Michael Shobowale](https://www.linkedin.com/in/michael-shobowale)
+- 🐙 **GitHub:** [@shoboske](https://github.com/shoboske)
+- 🐦 **X:** [@shoboske](https://x.com/shoboske)
+- 📫 **Contact:** [michaelshobowale.com/contact](https://michaelshobowale.com/contact)
+
+---
+
+*Building things, understanding how they work, and making them better. 🚀*
